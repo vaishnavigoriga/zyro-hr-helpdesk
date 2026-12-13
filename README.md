@@ -277,5 +277,3 @@ I also found that **distance scores alone can't separate in-scope from out-of-sc
 - Small practical things: Windows virtual environments, keeping API keys out of the browser and out of Git, and making a layout work from phones to desktops.
 
 ---
-
-*Built as part of the NxtWave Academy Gen AI project, using a fictional company dataset.*
