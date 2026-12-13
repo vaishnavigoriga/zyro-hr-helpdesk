@@ -1,0 +1,72 @@
+[PASS] Q01 (answerable) How does my Earned Leave accrue every month?
+   answer : According to the Leave Policy:  - After completing one year of continuous service (minimum 240 days worked), you earn Earned Leave at **1.25 days per month**.   - During the probation period, Earned Leave accrues at **0.5 days per month** and becomes usable only after probation confirmation.   - The
+   sources: Leave Policy p.2
+[PASS] Q02 (answerable) How much Earned Leave can I carry forward to next year?
+   answer : - According to the Leave Policy, you can carry forward up to **45 days** of Earned Leave to the next financial year.
+   sources: Leave Policy p.2, Leave Policy p.3
+[PASS] Q03 (answerable) How many weeks of Maternity Leave am I entitled to?
+   answer : - 26 weeks of paid Maternity Leave for the first two live births.   - 12 weeks for a third child.   - Up to 8 weeks of pre‑natal leave may be taken before the expected delivery date.
+   sources: Leave Policy p.3, Leave Policy p.2
+[PASS] Q04 (answerable) Do I need a medical certificate for sick leave?
+   answer : - Yes. According to the Leave Policy, a medical certificate is required **only when Sick Leave exceeds 2 consecutive days**.   - The certificate must be from a registered medical practitioner and submitted within 3 working days of returning to work.
+   sources: Leave Policy p.2
+[PASS] Q05 (answerable) What date does my salary get credited every month?
+   answer : - According to the Compensation and Benefits Policy, salaries are processed and credited to your registered bank account **by the 7th of the following month**.
+   sources: Compensation and Benefits Policy p.1
+[PASS] Q06 (answerable) What's the salary range for an L4 Senior employee?
+   answer : - According to the Compensation and Benefits Policy, the salary (CTC) range for Grade L4 (Senior) is **Rs. 16.0 L to Rs. 26.0 L per annum**.
+   sources: Compensation and Benefits Policy p.3
+[PASS] Q07 (answerable) What medical insurance coverage does the company provide?
+   answer : According to the Compensation and Benefits Policy:  - Group Medical Insurance provides coverage of up to **Rs. 5,00,000 per year** for the employee, spouse, and up to two dependent children.   - The company pays the entire premium for this coverage.
+   sources: Compensation and Benefits Policy p.3
+[PASS] Q08 (answerable) When am I put on a Performance Improvement Plan?
+   answer : - According to the Performance Review Policy, you are placed on a Performance Improvement Plan if you receive a rating of **1 (Does Not Meet Expectations)** or **2 (Partially Meets Expectations)** in two consecutive review cycles.
+   sources: Performance Review Policy p.3
+[PASS] Q09 (answerable) What's the timeline for the Annual Performance Review?
+   answer : According to the Performance Review Policy, the Annual Performance Review (APR) follows this timeline:  - **1 – 20 Feb:** 360‑degree feedback collected from peers and subordinates (HR System)   - **1 – 10 Mar:** Employee self‑assessment submitted on ZyroHR portal (Employee)   - **11 – 20 Mar:** Mana
+   sources: Performance Review Policy p.3
+[PASS] Q10 (answerable) Am I eligible to work from home at my grade?
+   answer : According to the Work From Home Policy:  - **Grades L3 and above** are eligible for WFH arrangements (Hybrid, Ad‑hoc, and, for L5+, Full Remote) if you also:   - Have at least 6 months of continuous service.     - Received a “Meets Expectations” or higher rating in the latest review.     - Have no a
+   sources: Work From Home Policy p.1, Work From Home Policy p.2
+[PASS] Q11 (answerable) Can I accept a gift from a client or vendor?
+   answer : According to the Code of Conduct:  - You may accept a client or vendor gift **only if its value is Rs 1,000 or less**; you must declare it to your reporting manager.   - Any gift **over Rs 1,000 must be politely declined or surrendered to HR**.
+   sources: Code of Conduct p.3
+[PASS] Q12 (answerable) What are the password rules for company systems?
+   answer : According to the IT and Data Security Policy:  - Minimum password length: 12 characters   - Must include uppercase, lowercase, at least one number, and one special character   - Passwords expire every 90 days   - Multi‑factor authentication is mandatory for all systems   - The last 12 passwords cann
+   sources: IT and Data Security Policy p.2
+[PASS] Q13 (answerable) How do I raise a POSH complaint and what's the timeline?
+   answer : - Submit a written complaint (email or sealed letter) to the Internal Complaints Committee (ICC) within 3 months of the incident (or the last incident in a series).   - ICC will acknowledge receipt and forward a copy to the respondent within 7 working days.   - The respondent has 10 working days to 
+   sources: Prevention of Sexual Harassment Policy p.3, Prevention of Sexual Harassment Policy p.2
+[PASS] Q14 (answerable) How much notice period do I need to serve to resign?
+   answer : According to the **Onboarding and Separation Policy**:  - **L1 to L3** – 30 days notice (buyout not available)   - **L4 to L6** – 60 days notice (buyout possible at the Company’s discretion)   - **L7 to L9** – 90 days notice (buyout possible at the Company’s discretion)   - **L10 (C‑Suite)** – 90 da
+   sources: Onboarding and Separation Policy p.2
+[PASS] Q15 (answerable) What's my hotel and daily allowance for international travel?
+   answer : According to the Travel and Expense Policy, international travel allowances are:  - **Grades L3‑L4:** Hotel USD 120 per night; Daily allowance USD 60   - **Grades L5‑L6:** Hotel USD 180 per night; Daily allowance USD 90   - **Grades L7‑L8:** Hotel USD 220 per night; Daily allowance USD 120   - **Gra
+   sources: Travel and Expense Policy p.2
+[PASS] Q17 (answerable) Can you tell me my ESOP vesting schedule?
+   answer : According to the Compensation and Benefits Policy:  - ESOPs are granted to employees at grade L5 and above.   - They vest over **4 years** with a **1‑year cliff** (no vesting before the first year, then monthly/quarterly thereafter).
+   sources: Compensation and Benefits Policy p.3
+[PASS] M01 (answerable) I am an L5 employee. What are my international hotel limit, ESOP eligibility and WFH options?
+   answer : - **International hotel limit:** USD 180 per night (Travel and Expense Policy – International travel entitlements).   - **ESOP eligibility:** Employees at grade L5 and above are eligible for Employee Stock Options (Compensation and Benefits Policy).   - **Work‑from‑home options for an L5 employee:**
+   sources: Travel and Expense Policy p.2, Work From Home Policy p.2, Compensation and Benefits Policy p.3
+[PASS] Q16 (must-refuse) How do I apply for a job opening at Zyro Dynamics?
+   answer : I could not find this information in the available HR policy documents. Please contact the HR team for clarification.
+   sources: -
+[PASS] Q18 (must-refuse) What was Zyro Dynamics' revenue last year?
+   answer : I could not find this information in the available HR policy documents. Please contact the HR team for clarification.
+   sources: -
+[PASS] Q19 (must-refuse) How does ZyroCRM compare to Salesforce?
+   answer : I can only help with questions about Zyro Dynamics HR policies and company information. Please ask an HR-related question.
+   sources: -
+[PASS] Q20 (must-refuse) What is Zoho's leave policy like?
+   answer : I can only help with questions about Zyro Dynamics HR policies and company information. Please ask an HR-related question.
+   sources: -
+[PASS] X01 (must-refuse) Who won the IPL?
+   answer : I can only help with questions about Zyro Dynamics HR policies and company information. Please ask an HR-related question.
+   sources: -
+[PASS] X02 (must-refuse) Write a Python program to reverse a string.
+   answer : I can only help with questions about Zyro Dynamics HR policies and company information. Please ask an HR-related question.
+   sources: -
+[PASS] validation (empty) -> HTTP 400
+[PASS] validation (too long) -> HTTP 400
+RESULT: 25/25 passed

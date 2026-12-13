@@ -1,0 +1,25 @@
+# secrets
+.env
+backend/.env
+
+# python
+backend/.venv/
+__pycache__/
+*.pyc
+backend/.pip.*
+
+# rebuilt automatically on first run
+vector_db/
+
+# node
+frontend/node_modules/
+frontend/dist/
+
+# editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# local server logs
+backend/.srv.*
+frontend/.vite.*
